@@ -8,7 +8,6 @@ from urllib.request import Request, urlopen
 import json
 import random
 
-
 HIGH_VALUE_KEYWORDS = (
     "algorithm", "data structure", "problem", "sql", "join", "normalization",
     "deadlock", "scheduling", "network", "security", "api", "oop", "recursion",
